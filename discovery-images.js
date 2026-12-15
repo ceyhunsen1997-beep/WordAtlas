@@ -1,0 +1,163 @@
+/* WordAtlas: article-linked Commons image resolver. No fair-use or unverified images. */
+const discoveryImageArticles=Object.freeze({
+  "PISA": "Leaning Tower of Pisa",
+  "PETRA": "Petra",
+  "MONA LISA": "Mona Lisa",
+  "EIFFEL TOWER": "Eiffel Tower",
+  "HAGIA SOPHIA": "Hagia Sophia",
+  "ANGKOR WAT": "Angkor Wat",
+  "BIG BEN": "Big Ben",
+  "TAJ MAHAL": "Taj Mahal",
+  "COLOSSEUM": "Colosseum",
+  "PANTHEON": "Pantheon, Rome",
+  "ALHAMBRA": "Alhambra",
+  "PARTHENON": "Parthenon",
+  "STONEHENGE": "Stonehenge",
+  "MACHU PICCHU": "Machu Picchu",
+  "STARRY NIGHT": "The Starry Night",
+  "VERSAILLES": "Palace of Versailles",
+  "SAGRADA FAMILIA": "Sagrada Família",
+  "ROSETTA STONE": "Rosetta Stone",
+  "PYRAMIDS": "Great Pyramid of Giza",
+  "SPHINX": "Great Sphinx of Giza",
+  "ACROPOLIS": "Acropolis of Athens",
+  "TOWER BRIDGE": "Tower Bridge",
+  "LONDON EYE": "London Eye",
+  "GREAT WALL": "Great Wall of China",
+  "MOAI": "Moai",
+  "MOUNT FUJI": "Mount Fuji",
+  "NIAGARA": "Niagara Falls",
+  "ULURU": "Uluru",
+  "BLUE MOSQUE": "Blue Mosque, Istanbul",
+  "NOTRE DAME": "Notre-Dame de Paris",
+  "SISTINE CHAPEL": "Sistine Chapel",
+  "TREVI FOUNTAIN": "Trevi Fountain",
+  "POMPEII": "Pompeii",
+  "LITTLE MERMAID": "The Little Mermaid (statue)",
+  "ALCATRAZ": "Alcatraz Island",
+  "CHICHEN ITZA": "Chichen Itza",
+  "TIKAL": "Tikal",
+  "BOROBUDUR": "Borobudur",
+  "PRAMBANAN": "Prambanan",
+  "BAGAN": "Bagan",
+  "LALIBELA": "Rock-Hewn Churches, Lalibela",
+  "ABU SIMBEL": "Abu Simbel temples",
+  "KARNAK": "Karnak",
+  "LUXOR TEMPLE": "Luxor Temple",
+  "VALLEY OF KINGS": "Valley of the Kings",
+  "EPHESUS": "Ephesus",
+  "GOBEKLI TEPE": "Göbekli Tepe",
+  "CAPPADOCIA": "Cappadocia",
+  "NEMRUT": "Mount Nemrut",
+  "HATTUSA": "Hattusa",
+  "PERGAMON": "Pergamon",
+  "ASPENDOS": "Aspendos",
+  "THE SCREAM": "The Scream",
+  "SUNFLOWERS": "Sunflowers (Van Gogh series)",
+  "GIRL WITH A PEARL": "Girl with a Pearl Earring",
+  "THE KISS": "The Kiss (Klimt)",
+  "GUERNICA": "Guernica (Picasso)",
+  "THE BIRTH OF VENUS": "The Birth of Venus (Botticelli)",
+  "THE LAST SUPPER": "The Last Supper (Leonardo)",
+  "DAVID": "David (Michelangelo)",
+  "PIETA": "Pietà (Michelangelo)",
+  "THE THINKER": "The Thinker",
+  "THE GREAT WAVE": "The Great Wave off Kanagawa",
+  "LAS MENINAS": "Las Meninas",
+  "THE NIGHT WATCH": "The Night Watch",
+  "THE PERSISTENCE OF MEMORY": "The Persistence of Memory",
+  "AMERICAN GOTHIC": "American Gothic",
+  "NIGHTHAWKS": "Nighthawks (Hopper)",
+  "THE SCHOOL OF ATHENS": "The School of Athens",
+  "PETRONAS TOWERS": "Petronas Towers",
+  "BURJ KHALIFA": "Burj Khalifa",
+  "SYDNEY OPERA HOUSE": "Sydney Opera House",
+  "GOLDEN GATE": "Golden Gate Bridge",
+  "BROOKLYN BRIDGE": "Brooklyn Bridge",
+  "GUGGENHEIM BILBAO": "Guggenheim Museum Bilbao",
+  "FALLINGWATER": "Fallingwater",
+  "VILLA SAVOYE": "Villa Savoye",
+  "BAUHAUS": "Bauhaus Dessau",
+  "POMPIDOU CENTRE": "Centre Pompidou",
+  "CRYSTAL PALACE": "The Crystal Palace",
+  "BRANDENBURG GATE": "Brandenburg Gate",
+  "REICHSTAG": "Reichstag building",
+  "ATOMIUM": "Atomium",
+  "HABITAT SIXTY SEVEN": "Habitat 67",
+  "MARINA BAY SANDS": "Marina Bay Sands",
+  "MILLAU VIADUCT": "Millau Viaduct",
+  "DOME OF THE ROCK": "Dome of the Rock",
+  "SAINT BASIL": "Saint Basil's Cathedral",
+  "CHARTRES": "Chartres Cathedral",
+  "MONT SAINT MICHEL": "Mont-Saint-Michel",
+  "DURHAM CATHEDRAL": "Durham Cathedral",
+  "COLOGNE CATHEDRAL": "Cologne Cathedral",
+  "SAN VITALE": "Basilica of San Vitale",
+  "TOPKAPI PALACE": "Topkapı Palace",
+  "DOLMABAHCE": "Dolmabahçe Palace",
+  "ISFAHAN SQUARE": "Naqsh-e Jahan Square",
+  "PERSEPOLIS": "Persepolis",
+  "SAMARKAND": "Samarkand",
+  "BUKHARA": "Bukhara",
+  "ITCHAN KALA": "Itchan Kala",
+  "POTALA PALACE": "Potala Palace",
+  "FORBIDDEN CITY": "Forbidden City",
+  "TEMPLE OF HEAVEN": "Temple of Heaven",
+  "BAYEUX TAPESTRY": "Bayeux Tapestry",
+  "BOOK OF KELLS": "Book of Kells",
+  "TERRACOTTA ARMY": "Terracotta Army",
+  "MASK OF TUTANKHAMUN": "Mask of Tutankhamun",
+  "NEFERTITI BUST": "Nefertiti Bust",
+  "WINGED VICTORY": "Winged Victory of Samothrace",
+  "VENUS DE MILO": "Venus de Milo",
+  "DISCOBOLUS": "Discobolus",
+  "LAOCOON": "Laocoön and His Sons",
+  "AUGUSTUS OF PRIMA PORTA": "Augustus of Prima Porta",
+  "ARA PACIS": "Ara Pacis",
+  "TRAJAN COLUMN": "Trajan's Column",
+  "ARCH OF TITUS": "Arch of Titus",
+  "PORTLAND VASE": "Portland Vase",
+  "SUTTON HOO HELMET": "Sutton Hoo helmet",
+  "ISHTAR GATE": "Ishtar Gate",
+  "STANDARD OF UR": "Standard of Ur"
+});
+const discoveryImagePromises=new Map();
+const discoveryImageBlocked=new Set(['GUERNICA','THE PERSISTENCE OF MEMORY','LITTLE MERMAID','GUGGENHEIM BILBAO','ATOMIUM']);
+function imageLicense(meta){
+ const short=(meta.LicenseShortName?.value||'').trim(),url=meta.LicenseUrl?.value||'';
+ const match=short.match(/^CC BY(-SA)? (2\.0|2\.5|3\.0|4\.0)$/i);
+ if(match){const expected='https://creativecommons.org/licenses/'+(match[1]?'by-sa':'by')+'/'+match[2]+'/';if(url.replace(/^http:/,'https:').replace(/\/?$/,'/')!==expected)return null;return {name:short,url:expected};}
+ if(/^CC0(?: 1\.0)?$/i.test(short)&&/creativecommons\.org\/publicdomain\/zero\/1\.0/.test(url))return{name:short,url:'https://creativecommons.org/publicdomain/zero/1.0/'};
+ if(/^Public domain$/i.test(short)&&meta.Copyrighted?.value==='False')return{name:'Public domain',url:'https://creativecommons.org/publicdomain/mark/1.0/'};
+ return null;
+}
+function imagePlain(html){const parsed=new DOMParser().parseFromString(String(html||''),'text/html');return (parsed.body.textContent||'').trim().slice(0,1200)}
+async function imageApi(host,params){const u=new URL('https://'+host+'/w/api.php');for(const [k,v] of Object.entries({...params,format:'json',formatversion:'2',origin:'*'}))u.searchParams.set(k,v);const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);try{const res=await fetch(u,{signal:ctrl.signal,credentials:'omit',referrerPolicy:'no-referrer'});if(!res.ok)throw Error('Image API '+res.status);const j=await res.json();if(j.error)throw Error(j.error.code);return j;}finally{clearTimeout(timer)}}
+async function resolveDiscoveryImage(item){
+ const article=discoveryImageArticles[item.title];if(!article||discoveryImageBlocked.has(item.title))return null;
+ if(discoveryImagePromises.has(item.title))return discoveryImagePromises.get(item.title);
+ const job=(async()=>{try{
+ const articleData=await imageApi('en.wikipedia.org',{action:'query',titles:article,redirects:'1',prop:'pageimages',piprop:'name',pilicense:'free'});
+ const page=articleData.query?.pages?.[0],file=page?.pageimage;if(!file)return null;
+ const commons=await imageApi('commons.wikimedia.org',{action:'query',titles:'File:'+file,redirects:'1',prop:'imageinfo',iiprop:'url|mime|extmetadata',iiurlwidth:'1000'});
+ const entry=commons.query?.pages?.[0]?.imageinfo?.[0];if(!entry||!/^image\/(jpeg|png|webp)$/.test(entry.mime||''))return null;
+ const meta=entry.extmetadata||{},license=imageLicense(meta),artist=imagePlain(meta.Artist?.value),credit=imagePlain(meta.Credit?.value),attribution=imagePlain(meta.Attribution?.value);
+ if(!license||(!artist&&!attribution)||imagePlain(meta.Restrictions?.value))return null;
+ const url=entry.thumburl||entry.url,source=entry.descriptionurl;
+ if(!url?.startsWith('https://upload.wikimedia.org/')||!source?.startsWith('https://commons.wikimedia.org/'))return null;
+ return {url,source,artist,credit,attribution,license,file,article};
+ }catch{return null}})();discoveryImagePromises.set(item.title,job);return job;
+}
+function discoveryVisual(item,compact=false){
+ const figure=document.createElement('figure');figure.className='licensedVisual'+(compact?' compact':'');
+ const status=document.createElement('div');status.className='visualStatus';status.textContent='…';status.setAttribute('role','status');figure.append(status);
+ const unavailable=()=>{status.hidden=false;status.textContent=({tr:'Lisanslı görsel bulunamadı',de:'Kein lizenziertes Bild verfügbar',es:'Imagen con licencia no disponible'}[document.documentElement.lang]||'Licensed image unavailable')};
+ const load=async()=>{const m=await resolveDiscoveryImage(item);if(!m){unavailable();return}
+ const img=document.createElement('img');img.alt=item.display||item.title;img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.className='discovery';
+ const caption=document.createElement('figcaption');caption.className='visualAttribution';
+ const source=document.createElement('a');source.href=m.source;source.target='_blank';source.rel='noopener noreferrer';source.textContent=m.file;
+ const license=document.createElement('a');license.href=m.license.url;license.target='_blank';license.rel='noopener noreferrer';license.textContent=m.license.name;
+ caption.append(source,document.createTextNode(' · '+(m.attribution||m.artist)+' · '),license);if(m.credit&&m.credit!==m.artist)caption.append(document.createTextNode(' · '+m.credit));
+ img.onload=()=>{status.hidden=true;img.hidden=false;caption.hidden=false};img.onerror=()=>{img.remove();caption.remove();unavailable()};img.hidden=true;caption.hidden=true;figure.append(img,caption);img.src=m.url;};
+ if(compact&&'IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();load()}},{rootMargin:'120px'});observer.observe(figure)}else load();return figure;
+}
