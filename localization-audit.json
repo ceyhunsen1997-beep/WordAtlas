@@ -1,0 +1,94 @@
+{
+  "en": {
+    "rows": 2219,
+    "covered": 2215,
+    "missing": [
+      "IF",
+      "MY",
+      "DURING",
+      "METANOIA"
+    ]
+  },
+  "fr": {
+    "rows": 2219,
+    "covered": 2219,
+    "missing": []
+  },
+  "it": {
+    "rows": 2219,
+    "covered": 2219,
+    "missing": []
+  },
+  "pt": {
+    "rows": 2219,
+    "covered": 2219,
+    "missing": []
+  },
+  "ru": {
+    "rows": 2219,
+    "covered": 2213,
+    "missing": [
+      "SUSPEND",
+      "PURGE",
+      "JUXTAPOSE",
+      "DELINEATE",
+      "POSTULATE",
+      "VINDICATE"
+    ]
+  },
+  "ar": {
+    "rows": 2219,
+    "covered": 2179,
+    "missing": [
+      "PLAUSIBLE",
+      "ELM",
+      "PARSIMONY",
+      "APOCRYPHAL",
+      "MUNIFICENT",
+      "ACCENT",
+      "DERIVE",
+      "PRAGMATISM",
+      "OSCILLATE",
+      "PALPABLE",
+      "UNDULATE",
+      "AXIOM",
+      "ANOMALY",
+      "FICKLE",
+      "MERETRICIOUS",
+      "ANIMADVERSION",
+      "LACHRYMOSE",
+      "THAUMATURGY",
+      "PREHENSILE",
+      "RAMIFICATION",
+      "PROPINQUITY",
+      "PULCHRITUDE",
+      "GERONTOCRACY",
+      "FAWNING",
+      "ICONOCLAST",
+      "INTERNECINE",
+      "CREPUSCULAR",
+      "VERISIMILITUDE",
+      "PUGNACIOUS",
+      "SATURNINE",
+      "PANEGYRIC",
+      "XENOPHOBIA",
+      "SENESCHAL",
+      "SCINTILLA",
+      "BEHEMOTH",
+      "SOLIPSISM",
+      "FULMINATE",
+      "EVANESCENT",
+      "PALLIATE",
+      "VISCERAL"
+    ]
+  },
+  "ja": {
+    "rows": 2219,
+    "covered": 2216,
+    "missing": [
+      "OR",
+      "INCLUSIVE",
+      "JUXTAPOSE"
+    ]
+  }
+}
