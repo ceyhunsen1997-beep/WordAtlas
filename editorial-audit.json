@@ -1,0 +1,15 @@
+{
+  "rows": 2219,
+  "uniqueWords": 2214,
+  "languageCount": 10,
+  "manualDictionaryCoverage": 2219,
+  "senseOverrides": [
+    "TIE|Kravat",
+    "INVOKE|Başvurmak",
+    "DISCURSIVE|Söz dolaştıran"
+  ],
+  "structuralErrors": [],
+  "independentNativeReview": false,
+  "browserRenderingVerified": false,
+  "notes": "AI-authored editorial dictionary; original Turkish German Spanish clues not independently revalidated. Coverage is not certification of accuracy."
+}
