@@ -135,7 +135,7 @@ function imageLicense(meta){
 function imagePlain(html){const parsed=new DOMParser().parseFromString(String(html||''),'text/html');return (parsed.body.textContent||'').trim().slice(0,1200)}
 async function imageApi(host,params){const u=new URL('https://'+host+'/w/api.php');for(const [k,v] of Object.entries({...params,format:'json',formatversion:'2',origin:'*'}))u.searchParams.set(k,v);const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);try{const res=await fetch(u,{signal:ctrl.signal,credentials:'omit',referrerPolicy:'no-referrer'});if(!res.ok)throw Error('Image API '+res.status);const j=await res.json();if(j.error)throw Error(j.error.code);return j;}finally{clearTimeout(timer)}}
 async function resolveDiscoveryImage(item){
- const pinned=verifiedDiscoveryImages[item.title];if(pinned){const file=pinned.file.replaceAll(' ','_');return {...pinned,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),url:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=960',credit:'',attribution:pinned.artist};}
+ const pinned=verifiedDiscoveryImages[item.title];if(pinned){const file=pinned.file.replaceAll(' ','_');return {...pinned,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),url:item.title==='PISA'?'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Leaning_tower_of_Pisa.jpg/960px-Leaning_tower_of_Pisa.jpg':'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Forum_(Pompeii)_and_the_Vesuvio.jpg/960px-Forum_(Pompeii)_and_the_Vesuvio.jpg',credit:'',attribution:pinned.artist};}
  const article=discoveryImageArticles[item.title];if(!article||discoveryImageBlocked.has(item.title))return null;
  if(discoveryImagePromises.has(item.title))return discoveryImagePromises.get(item.title);
  const job=(async()=>{try{
@@ -155,11 +155,11 @@ function discoveryVisual(item,compact=false){
  const status=document.createElement('div');status.className='visualStatus';status.textContent='…';status.setAttribute('role','status');figure.append(status);
  const unavailable=()=>{status.hidden=false;status.textContent=({tr:'Lisanslı görsel bulunamadı',de:'Kein lizenziertes Bild verfügbar',es:'Imagen con licencia no disponible'}[document.documentElement.lang]||'Licensed image unavailable')};
  const load=async()=>{const m=await resolveDiscoveryImage(item);if(!m){unavailable();return}
- const img=document.createElement('img');img.alt=item.display||item.title;img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.className='discovery';
+ const img=document.createElement('img');img.alt=item.display||item.title;img.loading=compact?'lazy':'eager';img.decoding='async';img.referrerPolicy='no-referrer';img.className='discovery';
  const caption=document.createElement('figcaption');caption.className='visualAttribution';
  const source=document.createElement('a');source.href=m.source;source.target='_blank';source.rel='noopener noreferrer';source.textContent=m.file;
  const license=document.createElement('a');license.href=m.license.url;license.target='_blank';license.rel='noopener noreferrer';license.textContent=m.license.name;
  caption.append(source,document.createTextNode(' · '+(m.attribution||m.artist)+' · '),license);if(m.credit&&m.credit!==m.artist)caption.append(document.createTextNode(' · '+m.credit));
- img.onload=()=>{status.hidden=true;img.hidden=false;caption.hidden=false};img.onerror=()=>{img.remove();caption.remove();unavailable()};img.hidden=true;caption.hidden=true;figure.append(img,caption);img.src=m.url;};
+ img.onload=()=>{status.hidden=true;img.hidden=false;caption.hidden=false};img.onerror=()=>{if(!img.dataset.retry&&m.url.includes('thumb.wikimedia.org')){img.dataset.retry='1';img.src=m.url.replace('thumb.wikimedia.org','upload.wikimedia.org');return}img.remove();caption.hidden=false;status.hidden=false;status.textContent='Görsel sunucusuna erişilemedi / Image network error';const link=document.createElement('a');link.href=m.source;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Open original image ↗';status.append(document.createElement('br'),link)};img.hidden=false;caption.hidden=true;figure.append(img,caption);img.src=m.url;};
  if(compact&&'IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();load()}},{rootMargin:'120px'});observer.observe(figure)}else load();return figure;
 }
