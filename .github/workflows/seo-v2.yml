@@ -1,0 +1,54 @@
+name: Publish SEO V2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/seo-v2.yml'
+      - 'scripts/seo-v2-pages.json'
+permissions:
+  contents: write
+concurrency:
+  group: seo-v2
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate and validate pages
+        run: |
+          python - <<'PY'
+          import json, pathlib, re, xml.etree.ElementTree as ET
+          root = pathlib.Path('.')
+          files = json.loads((root/'scripts/seo-v2-pages.json').read_text())
+          pages = {f['path']:f['content'] for f in files}
+          assert len(pages)==71
+          base = 'https://ceyhunsen1997-beep.github.io/WordAtlas/'
+          urls = {base+p.removesuffix('index.html') for p in pages if p.endswith('index.html')}
+          assert len(urls)==70
+          xml=ET.fromstring(pages['sitemap.xml'])
+          assert {x.text for x in xml.iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}==urls
+          for p,s in pages.items():
+              if not p.endswith('index.html'): continue
+              assert f'rel="canonical" href="{base+p.removesuffix("index.html")}"' in s
+              alts=re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">',s)
+              assert len(alts)==11 and all(u in urls for _,u in alts)
+              for src in re.findall(r'<script src="([^"]+)"',s):
+                  assert (root/pathlib.Path(p).parent/src.split('?')[0]).is_file(), (p,src)
+              assert 'app.js?v=seo2' in s
+          for p,s in pages.items():
+              dest=root/p
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              dest.write_text(s,encoding='utf-8')
+          print('Validated 70 pages and sitemap.')
+          PY
+          node --check app.js
+      - name: Commit generated pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.html' sitemap.xml
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish 60 localized CEFR pages"
+          git push origin HEAD:main
