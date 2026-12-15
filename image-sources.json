@@ -1,0 +1,214 @@
+{
+  "articles": {
+    "PISA": "Leaning Tower of Pisa",
+    "PETRA": "Petra",
+    "MONA LISA": "Mona Lisa",
+    "EIFFEL TOWER": "Eiffel Tower",
+    "HAGIA SOPHIA": "Hagia Sophia",
+    "ANGKOR WAT": "Angkor Wat",
+    "BIG BEN": "Big Ben",
+    "TAJ MAHAL": "Taj Mahal",
+    "COLOSSEUM": "Colosseum",
+    "PANTHEON": "Pantheon, Rome",
+    "ALHAMBRA": "Alhambra",
+    "PARTHENON": "Parthenon",
+    "STONEHENGE": "Stonehenge",
+    "MACHU PICCHU": "Machu Picchu",
+    "STARRY NIGHT": "The Starry Night",
+    "VERSAILLES": "Palace of Versailles",
+    "SAGRADA FAMILIA": "Sagrada Família",
+    "ROSETTA STONE": "Rosetta Stone",
+    "PYRAMIDS": "Great Pyramid of Giza",
+    "SPHINX": "Great Sphinx of Giza",
+    "ACROPOLIS": "Acropolis of Athens",
+    "TOWER BRIDGE": "Tower Bridge",
+    "LONDON EYE": "London Eye",
+    "GREAT WALL": "Great Wall of China",
+    "MOAI": "Moai",
+    "MOUNT FUJI": "Mount Fuji",
+    "NIAGARA": "Niagara Falls",
+    "ULURU": "Uluru",
+    "BLUE MOSQUE": "Blue Mosque, Istanbul",
+    "NOTRE DAME": "Notre-Dame de Paris",
+    "SISTINE CHAPEL": "Sistine Chapel",
+    "TREVI FOUNTAIN": "Trevi Fountain",
+    "POMPEII": "Pompeii",
+    "LITTLE MERMAID": "The Little Mermaid (statue)",
+    "ALCATRAZ": "Alcatraz Island",
+    "CHICHEN ITZA": "Chichen Itza",
+    "TIKAL": "Tikal",
+    "BOROBUDUR": "Borobudur",
+    "PRAMBANAN": "Prambanan",
+    "BAGAN": "Bagan",
+    "LALIBELA": "Rock-Hewn Churches, Lalibela",
+    "ABU SIMBEL": "Abu Simbel temples",
+    "KARNAK": "Karnak",
+    "LUXOR TEMPLE": "Luxor Temple",
+    "VALLEY OF KINGS": "Valley of the Kings",
+    "EPHESUS": "Ephesus",
+    "GOBEKLI TEPE": "Göbekli Tepe",
+    "CAPPADOCIA": "Cappadocia",
+    "NEMRUT": "Mount Nemrut",
+    "HATTUSA": "Hattusa",
+    "PERGAMON": "Pergamon",
+    "ASPENDOS": "Aspendos",
+    "THE SCREAM": "The Scream",
+    "SUNFLOWERS": "Sunflowers (Van Gogh series)",
+    "GIRL WITH A PEARL": "Girl with a Pearl Earring",
+    "THE KISS": "The Kiss (Klimt)",
+    "GUERNICA": "Guernica (Picasso)",
+    "THE BIRTH OF VENUS": "The Birth of Venus (Botticelli)",
+    "THE LAST SUPPER": "The Last Supper (Leonardo)",
+    "DAVID": "David (Michelangelo)",
+    "PIETA": "Pietà (Michelangelo)",
+    "THE THINKER": "The Thinker",
+    "THE GREAT WAVE": "The Great Wave off Kanagawa",
+    "LAS MENINAS": "Las Meninas",
+    "THE NIGHT WATCH": "The Night Watch",
+    "THE PERSISTENCE OF MEMORY": "The Persistence of Memory",
+    "AMERICAN GOTHIC": "American Gothic",
+    "NIGHTHAWKS": "Nighthawks (Hopper)",
+    "THE SCHOOL OF ATHENS": "The School of Athens",
+    "PETRONAS TOWERS": "Petronas Towers",
+    "BURJ KHALIFA": "Burj Khalifa",
+    "SYDNEY OPERA HOUSE": "Sydney Opera House",
+    "GOLDEN GATE": "Golden Gate Bridge",
+    "BROOKLYN BRIDGE": "Brooklyn Bridge",
+    "GUGGENHEIM BILBAO": "Guggenheim Museum Bilbao",
+    "FALLINGWATER": "Fallingwater",
+    "VILLA SAVOYE": "Villa Savoye",
+    "BAUHAUS": "Bauhaus Dessau",
+    "POMPIDOU CENTRE": "Centre Pompidou",
+    "CRYSTAL PALACE": "The Crystal Palace",
+    "BRANDENBURG GATE": "Brandenburg Gate",
+    "REICHSTAG": "Reichstag building",
+    "ATOMIUM": "Atomium",
+    "HABITAT SIXTY SEVEN": "Habitat 67",
+    "MARINA BAY SANDS": "Marina Bay Sands",
+    "MILLAU VIADUCT": "Millau Viaduct",
+    "DOME OF THE ROCK": "Dome of the Rock",
+    "SAINT BASIL": "Saint Basil's Cathedral",
+    "CHARTRES": "Chartres Cathedral",
+    "MONT SAINT MICHEL": "Mont-Saint-Michel",
+    "DURHAM CATHEDRAL": "Durham Cathedral",
+    "COLOGNE CATHEDRAL": "Cologne Cathedral",
+    "SAN VITALE": "Basilica of San Vitale",
+    "TOPKAPI PALACE": "Topkapı Palace",
+    "DOLMABAHCE": "Dolmabahçe Palace",
+    "ISFAHAN SQUARE": "Naqsh-e Jahan Square",
+    "PERSEPOLIS": "Persepolis",
+    "SAMARKAND": "Samarkand",
+    "BUKHARA": "Bukhara",
+    "ITCHAN KALA": "Itchan Kala",
+    "POTALA PALACE": "Potala Palace",
+    "FORBIDDEN CITY": "Forbidden City",
+    "TEMPLE OF HEAVEN": "Temple of Heaven",
+    "BAYEUX TAPESTRY": "Bayeux Tapestry",
+    "BOOK OF KELLS": "Book of Kells",
+    "TERRACOTTA ARMY": "Terracotta Army",
+    "MASK OF TUTANKHAMUN": "Mask of Tutankhamun",
+    "NEFERTITI BUST": "Nefertiti Bust",
+    "WINGED VICTORY": "Winged Victory of Samothrace",
+    "VENUS DE MILO": "Venus de Milo",
+    "DISCOBOLUS": "Discobolus",
+    "LAOCOON": "Laocoön and His Sons",
+    "AUGUSTUS OF PRIMA PORTA": "Augustus of Prima Porta",
+    "ARA PACIS": "Ara Pacis",
+    "TRAJAN COLUMN": "Trajan's Column",
+    "ARCH OF TITUS": "Arch of Titus",
+    "PORTLAND VASE": "Portland Vase",
+    "SUTTON HOO HELMET": "Sutton Hoo helmet",
+    "ISHTAR GATE": "Ishtar Gate",
+    "STANDARD OF UR": "Standard of Ur"
+  },
+  "pinned": {
+    "PISA": {
+      "file": "Leaning tower of Pisa.jpg",
+      "artist": "Samuli Lintula",
+      "license": {
+        "name": "CC BY 2.5",
+        "url": "https://creativecommons.org/licenses/by/2.5/"
+      },
+      "review": "source-page-reviewed"
+    },
+    "POMPEII": {
+      "file": "Forum (Pompeii) and the Vesuvio.jpg",
+      "artist": "Commonists",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "review": "source-page-reviewed"
+    },
+    "MONA LISA": {
+      "file": "Mona Lisa.jpg",
+      "artist": "Leonardo da Vinci",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "review": "source-page-reviewed"
+    },
+    "EIFFEL TOWER": {
+      "file": "Eiffel Tower (244921432).jpg",
+      "artist": "William Marnoch",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "review": "source-page-reviewed"
+    },
+    "PETRA": {
+      "file": "Al-Khazneh, Petra, Jordan.jpg",
+      "artist": "Vyacheslav Argenberg",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "review": "source-page-reviewed"
+    },
+    "HAGIA SOPHIA": {
+      "file": "Hagia Sophia Istanbul July 2022-1.jpg",
+      "artist": "Alvesgaspar",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "review": "source-page-reviewed"
+    },
+    "TAJ MAHAL": {
+      "file": "The Taj Mahal, India.jpg",
+      "artist": "Anik Karmakar",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "review": "source-page-reviewed"
+    },
+    "COLOSSEUM": {
+      "file": "Colosseum Rome DSC06208.jpg",
+      "artist": "Debashritaiitmandi",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "review": "source-page-reviewed"
+    },
+    "STARRY NIGHT": {
+      "file": "Van Gogh - Starry Night - Google Art Project.jpg",
+      "artist": "Vincent van Gogh",
+      "license": {
+        "name": "Public domain",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "review": "source-page-reviewed"
+    }
+  },
+  "blocked": [
+    "GUERNICA",
+    "THE PERSISTENCE OF MEMORY",
+    "LITTLE MERMAID",
+    "GUGGENHEIM BILBAO",
+    "ATOMIUM"
+  ]
+}
