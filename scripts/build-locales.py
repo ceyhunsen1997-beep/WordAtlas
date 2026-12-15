@@ -26,6 +26,10 @@ def valid(s,w,l):
     return True
 nltk.download('wordnet',quiet=True,raise_on_error=True)
 nltk.download('omw-1.4',quiet=True,raise_on_error=True)
+try:
+    nltk.download('omw-2.0',quiet=True,raise_on_error=True)
+except Exception:
+    pass
 wn.ensure_loaded()
 # Keep the full original licence alongside the generated data.
 (root/'WORDNET-LICENSE.txt').write_text(wn.open('LICENSE').read(),encoding='utf-8')
@@ -49,7 +53,10 @@ def english(row,guess):
     w=row[0].lower(); candidates=wn.synsets(w)
     es=norm(row[3]); en=norm(guess)
     def score(s):
-        sp=[norm(l.name()) for l in s.lemmas('spa')]
+        try:
+            sp=[norm(l.name()) for l in s.lemmas('spa')]
+        except (LookupError, ValueError, OSError):
+            sp=[]
         eng=[norm(l.name()) for l in s.lemmas()]
         exact=any(x==es for x in sp)
         near=max([SequenceMatcher(None,x,es).ratio() for x in sp]+[0])
