@@ -121,6 +121,7 @@ const discoveryImageArticles=Object.freeze({
   "ISHTAR GATE": "Ishtar Gate",
   "STANDARD OF UR": "Standard of Ur"
 });
+const verifiedDiscoveryImages={"PISA":{"file":"Leaning tower of Pisa.jpg","artist":"Samuli Lintula","license":{"name":"CC BY 2.5","url":"https://creativecommons.org/licenses/by/2.5/"}},"POMPEII":{"file":"Forum (Pompeii) and the Vesuvio.jpg","artist":"Commonists","license":{"name":"CC BY-SA 4.0","url":"https://creativecommons.org/licenses/by-sa/4.0/"}}};
 const discoveryImagePromises=new Map();
 const discoveryImageBlocked=new Set(['GUERNICA','THE PERSISTENCE OF MEMORY','LITTLE MERMAID','GUGGENHEIM BILBAO','ATOMIUM']);
 function imageLicense(meta){
@@ -134,6 +135,7 @@ function imageLicense(meta){
 function imagePlain(html){const parsed=new DOMParser().parseFromString(String(html||''),'text/html');return (parsed.body.textContent||'').trim().slice(0,1200)}
 async function imageApi(host,params){const u=new URL('https://'+host+'/w/api.php');for(const [k,v] of Object.entries({...params,format:'json',formatversion:'2',origin:'*'}))u.searchParams.set(k,v);const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);try{const res=await fetch(u,{signal:ctrl.signal,credentials:'omit',referrerPolicy:'no-referrer'});if(!res.ok)throw Error('Image API '+res.status);const j=await res.json();if(j.error)throw Error(j.error.code);return j;}finally{clearTimeout(timer)}}
 async function resolveDiscoveryImage(item){
+ const pinned=verifiedDiscoveryImages[item.title];if(pinned){const file=pinned.file.replaceAll(' ','_');return {...pinned,source:'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file),url:'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(file)+'?width=960',credit:'',attribution:pinned.artist};}
  const article=discoveryImageArticles[item.title];if(!article||discoveryImageBlocked.has(item.title))return null;
  if(discoveryImagePromises.has(item.title))return discoveryImagePromises.get(item.title);
  const job=(async()=>{try{
@@ -144,9 +146,9 @@ async function resolveDiscoveryImage(item){
  const meta=entry.extmetadata||{},license=imageLicense(meta),artist=imagePlain(meta.Artist?.value),credit=imagePlain(meta.Credit?.value),attribution=imagePlain(meta.Attribution?.value);
  if(!license||(!artist&&!attribution)||imagePlain(meta.Restrictions?.value))return null;
  const url=entry.thumburl||entry.url,source=entry.descriptionurl;
- if(!url?.startsWith('https://upload.wikimedia.org/')||!source?.startsWith('https://commons.wikimedia.org/'))return null;
+ if(!/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(url||'')||!source?.startsWith('https://commons.wikimedia.org/'))return null;
  return {url,source,artist,credit,attribution,license,file,article};
- }catch{return null}})();discoveryImagePromises.set(item.title,job);return job;
+ }catch{return null}})();discoveryImagePromises.set(item.title,job);job.then(m=>{if(!m)discoveryImagePromises.delete(item.title)});return job;
 }
 function discoveryVisual(item,compact=false){
  const figure=document.createElement('figure');figure.className='licensedVisual'+(compact?' compact':'');
