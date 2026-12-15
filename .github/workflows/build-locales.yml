@@ -1,0 +1,41 @@
+name: Build static multilingual clues
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/build-locales.yml'
+      - 'scripts/build-locales.py'
+      - 'localization-input.json'
+permissions:
+  contents: write
+concurrency:
+  group: wordatlas-localization
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install translation and dictionary tools
+        run: |
+          python -m pip install "torch>=2.6,<3" --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install "transformers>=4.51,<5" sentencepiece nltk sacremoses
+      - name: Build static dictionaries
+        run: python scripts/build-locales.py
+      - name: Validate output and publish beta dictionaries
+        run: |
+          node --check locales-generated.js
+          test -s WORDNET-LICENSE.txt
+          python -m json.tool localization-audit.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add locales-generated.js localization-audit.json WORDNET-LICENSE.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Build multilingual clue pack and coverage report"
+            git push origin HEAD:main
+          fi
