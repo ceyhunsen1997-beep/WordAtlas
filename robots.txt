@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ceyhunsen1997-beep.github.io/WordAtlas/sitemap.xml
