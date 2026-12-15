@@ -1,2 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/</loc></url>
+<url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/en/</loc></url>
+<url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/de/</loc></url>
+<url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/es/</loc></url>
+<url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/fr/</loc></url>
+<url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/it/</loc></url>
+<url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/pt/</loc></url>
+<url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/ru/</loc></url>
+<url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/ar/</loc></url>
+<url><loc>https://ceyhunsen1997-beep.github.io/WordAtlas/ja/</loc></url>
+</urlset>
