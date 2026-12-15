@@ -1,0 +1,63 @@
+{
+  "en": {
+    "IF": "On condition that",
+    "MY": "Belonging to me",
+    "DURING": "In the course of",
+    "METANOIA": "Profound change of mind"
+  },
+  "ru": {
+    "SUSPEND": "приостанавливать",
+    "PURGE": "очищать",
+    "JUXTAPOSE": "сопоставлять рядом",
+    "DELINEATE": "очерчивать границы",
+    "POSTULATE": "выдвигать предположение",
+    "VINDICATE": "оправдывать"
+  },
+  "ar": {
+    "PLAUSIBLE": "معقول",
+    "ELM": "شجرة الدردار",
+    "PARSIMONY": "البخل",
+    "APOCRYPHAL": "مشكوك في صحته",
+    "MUNIFICENT": "سخي للغاية",
+    "ACCENT": "لكنة",
+    "DERIVE": "يشتق",
+    "PRAGMATISM": "البراغماتية",
+    "OSCILLATE": "يتذبذب",
+    "PALPABLE": "ملموس",
+    "UNDULATE": "يتموج",
+    "AXIOM": "بديهية",
+    "ANOMALY": "شذوذ",
+    "FICKLE": "متقلب",
+    "MERETRICIOUS": "جذاب بشكل زائف",
+    "ANIMADVERSION": "انتقاد لاذع",
+    "LACHRYMOSE": "كثير البكاء",
+    "THAUMATURGY": "صنع المعجزات",
+    "PREHENSILE": "قادر على الإمساك",
+    "RAMIFICATION": "تفرع",
+    "PROPINQUITY": "قرب",
+    "PULCHRITUDE": "جمال",
+    "GERONTOCRACY": "حكم المسنين",
+    "FAWNING": "متملق",
+    "ICONOCLAST": "محطم الأصنام",
+    "INTERNECINE": "مدمر داخليًا",
+    "CREPUSCULAR": "متعلق بالشفق",
+    "VERISIMILITUDE": "شبه بالحقيقة",
+    "PUGNACIOUS": "ميال للشجار",
+    "SATURNINE": "كئيب",
+    "PANEGYRIC": "قصيدة مدح",
+    "XENOPHOBIA": "كراهية الأجانب",
+    "SENESCHAL": "وكيل القصر",
+    "SCINTILLA": "شرارة",
+    "BEHEMOTH": "كائن ضخم",
+    "SOLIPSISM": "مذهب الأنا وحدها",
+    "FULMINATE": "يندد بشدة",
+    "EVANESCENT": "سريع الزوال",
+    "PALLIATE": "يخفف",
+    "VISCERAL": "غريزي"
+  },
+  "ja": {
+    "OR": "または",
+    "INCLUSIVE": "包括的な",
+    "JUXTAPOSE": "並べて置く"
+  }
+}
