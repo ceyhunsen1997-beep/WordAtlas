@@ -74,6 +74,9 @@ for j,l in enumerate(langs):
         t=t.strip()
         if l=='en': t=english(r,t)
         if valid(t,r[0],l): result[key(r)][j]=t
+    manual=json.loads((root/'localization-manual.json').read_text()) if (root/'localization-manual.json').exists() else {}
+    for r in rows:
+        if r[0] in manual.get(l,{}): result[key(r)][j]=manual[l][r[0]]
     audit[l]={'rows':len(rows),'covered':sum(valid(v[j],json.loads(k)[0],l) for k,v in result.items()),'missing':[json.loads(k)[0] for k,v in result.items() if not valid(v[j],json.loads(k)[0],l)]}
     print(l,audit[l]['covered'],'/',len(rows),flush=True)
 (root/'locales-generated.js').write_text('/* Generated from Spanish clue meanings using M2M100; English definitions from Princeton WordNet 3.0. Editorial review required. See WORDNET-LICENSE.txt. */\nconst generatedLocaleClues='+json.dumps(result,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
