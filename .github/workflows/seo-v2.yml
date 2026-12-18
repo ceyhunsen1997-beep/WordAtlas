@@ -35,7 +35,7 @@ jobs:
               alts=re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">',s)
               assert len(alts)==11 and all(u in urls for _,u in alts)
               for src in re.findall(r'<script src="([^"]+)"',s):
-                  assert (root/pathlib.Path(p).parent/src.split('?')[0]).is_file(), (p,src)
+                  assert (root/pathlib.Path(p).parent/src.split('?')[0]).resolve().is_file(), (p,src)
               assert 'app.js?v=seo2' in s
           for p,s in pages.items():
               dest=root/p
