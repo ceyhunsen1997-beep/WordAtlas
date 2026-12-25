@@ -1,0 +1,33 @@
+name: Validate SEO V3
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, 'seo-v3*']
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check all generated pages and links
+        run: python3 scripts/seo-v3.py --check
+      - name: Prove regeneration is idempotent
+        run: |
+          python3 scripts/seo-v3.py
+          git diff --exit-code
+      - name: Check existing game script
+        run: node --check app.js
+      - name: Browser smoke tests
+        run: |
+          python3 -m pip install playwright==1.58.2
+          python3 -m playwright install --with-deps chromium
+          mkdir -p /tmp/wa-preview
+          ln -s "$GITHUB_WORKSPACE" /tmp/wa-preview/WordAtlas
+          python3 -m http.server 8077 --bind 127.0.0.1 --directory /tmp/wa-preview &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for n in 1 2 3 4 5; do curl -fsS -o /dev/null http://127.0.0.1:8077/WordAtlas/ && break; sleep 1; done
+          python3 scripts/seo-v3-browser.py

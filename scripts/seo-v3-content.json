@@ -1,0 +1,532 @@
+{
+  "tr": {
+    "name": "Türkçe",
+    "hub": "İngilizce kelime öğrenme rehberleri",
+    "intro": "Sadece kelimenin Türkçe karşılığını görmek yerine onu hatırlamayı, yazmayı ve kullanmayı öğren. Kendi seviyene uygun bulmacaları seç ve aşağıdaki kısa çalışmalarla öğrendiklerini pekiştir.",
+    "play": "Bulmaca çöz",
+    "guides": "Öğrenme rehberleri",
+    "exercise": "Şimdi dene",
+    "answer": "Kontrol et",
+    "levels": "Seviyene göre çalış",
+    "levelText": [
+      "Her gün karşılaştığın nesne ve eylemler.",
+      "Alışveriş, yolculuk ve günlük alışkanlıklar.",
+      "Deneyimleri anlatma ve görüş bildirme.",
+      "Gerekçeler, karşılaştırmalar ve kelime aileleri.",
+      "Akademik ve mesleki ifadeler.",
+      "Nüanslar, deyimler ve kesin kelime seçimi."
+    ],
+    "articles": [
+      [
+        "15 dakikada İngilizce kelime çalışma rutini",
+        "Her gün sürdürebileceğin kısa bir İngilizce çalışması: hatırlama, yazma ve cümle kurma.",
+        "İlk beş dakika",
+        "Dün öğrendiğin kelimelerden beşini seç. Deftere yalnızca Türkçe ipuçlarını yaz, İngilizce karşılıklarını kapat. Hatırladıklarını sesli söyle ve yaz. Yanlış olanı silmek yerine doğru yazımı yanına ekle. Böylece bir sonraki çalışmada nerede zorlandığını görürsün.",
+        "Sonraki yedi dakika",
+        "A1 veya A2 seviyesinde bir bulmaca aç. Cevabı tahmin etmeden önce ipucunu ve kutu sayısını oku. Bir kelime takılırsa geçici olarak atla, kesişen harfler geldikten sonra yeniden dene. Son üç dakikada zorlandığın iki kelimeyle kendi hayatından birer cümle kur; örneğin “I take the bus to work.”",
+        "İpucu: her gün yaptığın bir eylem. “I ___ breakfast at seven.” Boşluğu doldur. Ardından aynı fiille kendin hakkında bir cümle yaz.",
+        "have; örnek: I have lunch at noon.",
+        "Sıklık hedefi koy: bir defterde bugün 5 kelimeden kaçını ipucuyla hatırladığını işaretle. Yeni kelime sayısını artırmak yerine yanlışların azalmasına odaklan. İngilizcede “have breakfast” bir kelime grubu olarak öğrenilebilir; Türkçedeki “kahvaltı yapmak” ifadesini kelimesi kelimesine “make breakfast” diye çevirmek farklı bir anlama gelir (kahvaltıyı hazırlamak)."
+      ],
+      [
+        "İngilizce kelimeleri unutmamak için aralıklı tekrar",
+        "Bir kelimeyi okumanın ötesine geç: 1, 3 ve 7 günlük esnek hatırlama planı.",
+        "Listeyi sınava dönüştür",
+        "Yeni öğrendiğin kelimeyi bir kâğıdın bir yüzüne İngilizce, diğer yüzüne anlamı ve kısa bir örnekle yaz. Ertesi gün önce anlamdan İngilizceye hatırlamaya çalış. Doğru cevabı görmeden tahmin etmek önemli; sadece tekrar okumak sana neyi öğrenemediğini göstermez.",
+        "Aralıkları sonuca göre ayarla",
+        "Bugün öğrendiğin beş kelimeyi yarın, üç gün ve bir hafta sonra sınayabilirsin. Bunlar başlangıç aralıklarıdır, zor gelen kelimeyi daha erken tekrarla. Örneğin “borrow” ile “lend” sözcüklerini farklı yönleri olan bir alışveriş gibi düşün. Birini diğerinin yerine kullanırsan iki örnek cümle yaz ve sonraki gün yeniden kontrol et.",
+        "“Can I ___ your pen?” ve “Could you ___ me your pen?” cümlelerine borrow veya lend yerleştir. Cevabı kapatıp yarın yeniden dene.",
+        "borrow; lend.",
+        "Kartlara yalnızca tek sözcük yazmak yerine bir kullanım bağlamı ekle: “borrow a book from a friend”, “lend a book to a friend”. Özellikle edat ve sözcük birlikteliklerini birlikte öğrenmek, cümle kurarken sana daha iyi bir ipucu sağlar."
+      ],
+      [
+        "İngilizce çengel bulmaca çözme stratejileri",
+        "İpuçları, kesişen harfler ve anlamı birlikte kullanarak İngilizce kelime dağarcığını geliştir.",
+        "Önce kesin cevapları bul",
+        "Kısa, tanıdık ipuçlarından başla. Kutuların sayısı ve yönüyle cevabın yazımını kontrol et. Bilmediğin sözcüğü hemen arama; diğer cevapların verdiği harfleri kullan. Bir harf iki kelimeye de uymuyorsa önce en az emin olduğun cevaba dön.",
+        "Anlamı cümleyle doğrula",
+        "Aynı İngilizce kelimenin farklı anlamları olabilir: “bank” para kurumu veya nehir kıyısı demektir. İpucundaki bağlamı gözden geçir. Bulmacayı bitirdikten sonra yalnızca yanlış yaptığın üç kelimeyi seç ve her biriyle yeni bir cümle kur. Böylece bulmacada tanıdığın kelimeyi konuşmada da kullanmaya çalışırsın.",
+        "Dört harf: “the side of a river”. İkinci harf A. Kelimeyi bul, sonra farklı anlamını içeren bir cümle yaz.",
+        "bank; örnek: I went to the bank to get cash.",
+        "İpucunun sözcük türüne bak. “A person who teaches” bir isim gerektirirken “to teach” fiili işaret eder. Kutu sayısı ve kesişmelerle birlikte düşün. Sözlüğe baktığında yalnızca anlamı değil, doğru yazımı da not et."
+      ]
+    ]
+  },
+  "en": {
+    "name": "English",
+    "hub": "English vocabulary learning guides",
+    "intro": "Build a habit of recalling, spelling and using English words rather than simply recognising them. Choose a crossword at your level and make the most of the short exercises below.",
+    "play": "Play a crossword",
+    "guides": "Learning guides",
+    "exercise": "Try it",
+    "answer": "Check your answer",
+    "levels": "Practise by level",
+    "levelText": [
+      "Familiar objects and everyday actions.",
+      "Shopping, travel and daily routines.",
+      "Experiences and personal opinions.",
+      "Reasons, comparisons and word families.",
+      "Academic and professional expressions.",
+      "Nuance, idioms and precise word choice."
+    ],
+    "articles": [
+      [
+        "A 15-minute daily English vocabulary routine",
+        "A manageable daily routine combining recall, spelling and using new words in your own sentences.",
+        "The first five minutes",
+        "Choose five words from yesterday's practice. Write a clue for each, then hide the original words and say and spell the answers. Keep a note of the mistakes alongside the corrections. This helps you decide which words need more attention tomorrow rather than repeating the whole list.",
+        "The next seven minutes",
+        "Open a crossword at A1 or A2 level. Read each clue and count the squares before guessing. If you are stuck, move on and come back when crossing letters appear. Spend the final three minutes on two words you found difficult: use each in a sentence about your own life. For instance, “I take the bus to work.”",
+        "Complete “I ___ breakfast at seven.” Then write a different sentence about yourself with the same verb.",
+        "have; for example: I have lunch at noon.",
+        "Track how many of your five words you recalled without hints. If you can reliably recall them, replace one or two tomorrow rather than increasing the daily load. Learn whole expressions, too: “have breakfast” is the usual way to describe eating breakfast; “make breakfast” means preparing it."
+      ],
+      [
+        "How to remember English words with spaced review",
+        "A flexible one-, three- and seven-day routine for practising recall instead of rereading vocabulary lists.",
+        "Turn a list into a test",
+        "For a new word, put the English spelling on one side of a card and its meaning and an example on the other. The next day, try to retrieve the word from its meaning before looking at the spelling. Making an honest attempt tells you more than recognising an answer on an open list.",
+        "Adjust the gap to the result",
+        "Try reviewing five new words tomorrow, three days later and a week later. These are starting points, not fixed rules; review words you miss sooner. For example, “borrow” and “lend” describe opposite sides of the same exchange. If you mix them up, make two contrasting sentences and test yourself again tomorrow.",
+        "Fill in borrow or lend: “Can I ___ your pen?” and “Could you ___ me your pen?” Cover the answers and repeat tomorrow.",
+        "borrow; lend.",
+        "Add useful word combinations to your cards, not just translations: “borrow a book from a friend” and “lend a book to a friend”. A specific situation and its prepositions give you more to retrieve than an isolated word does."
+      ],
+      [
+        "How to solve English crosswords and learn vocabulary",
+        "Use clues, crossing letters and context together to learn words through crosswords.",
+        "Start with answers you know",
+        "Begin with short, familiar clues. Count the squares and check the direction before entering a word. Instead of looking up every unfamiliar word, use letters from intersecting answers. If a letter cannot fit both words, revisit the answer you were least sure of first.",
+        "Check the meaning in context",
+        "A word can have multiple meanings: “bank” can be a financial institution or the side of a river. Check which sense the clue suggests. When you finish a puzzle, select three words you found difficult and write a new sentence for each. Recognising a word in a puzzle is useful, but producing it in a sentence is a different skill worth practising.",
+        "Four letters: “the side of a river”. The second letter is A. Find the word and then write a sentence using its other meaning.",
+        "bank; for example: I went to the bank to get cash.",
+        "Pay attention to the clue's part of speech. “A person who teaches” asks for a noun, whereas “to teach” suggests a verb. Use this together with length and crossing letters. When you look up a word, also notice its spelling and typical word combinations."
+      ]
+    ]
+  },
+  "de": {
+    "name": "Deutsch",
+    "hub": "Englischen Wortschatz lernen: Ratgeber",
+    "intro": "Lerne englische Wörter nicht nur wiederzuerkennen, sondern auch abzurufen, zu schreiben und anzuwenden. Wähle ein Kreuzworträtsel passend zu deinem Niveau und ergänze es mit kurzen Übungen.",
+    "play": "Kreuzworträtsel lösen",
+    "guides": "Lernratgeber",
+    "exercise": "Jetzt ausprobieren",
+    "answer": "Lösung prüfen",
+    "levels": "Nach Niveau üben",
+    "levelText": [
+      "Vertraute Gegenstände und Alltagshandlungen.",
+      "Einkaufen, Reisen und Tagesabläufe.",
+      "Erfahrungen schildern und Meinungen äußern.",
+      "Begründungen, Vergleiche und Wortfamilien.",
+      "Akademische und berufliche Ausdrücke.",
+      "Nuancen, Redewendungen und präzise Wortwahl."
+    ],
+    "articles": [
+      [
+        "Englisch lernen: 15 Minuten Wortschatztraining am Tag",
+        "Eine kurze tägliche Routine aus aktivem Abrufen, Schreiben und eigenen Beispielsätzen.",
+        "Die ersten fünf Minuten",
+        "Wähle fünf Wörter von gestern. Schreibe zu jedem einen deutschen Hinweis und decke die englischen Wörter ab. Sprich und schreibe die Lösungen aus dem Gedächtnis. Notiere falsche Schreibweisen neben der Korrektur, damit du morgen gezielt wiederholen kannst.",
+        "Die nächsten sieben Minuten",
+        "Öffne ein Kreuzworträtsel auf A1- oder A2-Niveau. Lies den Hinweis und zähle die Kästchen, bevor du rätst. Überspringe schwierige Wörter zunächst und kehre zurück, sobald Buchstaben aus anderen Lösungen sichtbar sind. In den letzten drei Minuten bildest du mit zwei schwierigen Wörtern Sätze über deinen Alltag. Beispiel: “I take the bus to work.”",
+        "Ergänze “I ___ breakfast at seven.” und schreibe einen weiteren Satz über dich mit demselben Verb.",
+        "have; Beispiel: I have lunch at noon.",
+        "Notiere, wie viele deiner fünf Wörter du ohne Hilfe abrufen konntest. Ersetze erst dann ein oder zwei Wörter, wenn der Abruf zuverlässig klappt. Lerne auch Wortverbindungen: “have breakfast” heißt frühstücken; “make breakfast” bedeutet, das Frühstück zuzubereiten."
+      ],
+      [
+        "Englische Vokabeln mit verteiltem Wiederholen behalten",
+        "Ein flexibler Lernplan mit Abständen von einem, drei und sieben Tagen.",
+        "Aus der Wortliste wird ein Test",
+        "Schreibe das englische Wort auf eine Karte und die Bedeutung mit einem kurzen Beispiel auf die Rückseite. Versuche am nächsten Tag, das Wort aus der Bedeutung abzurufen, bevor du die Lösung ansiehst. So erkennst du Lücken, die beim bloßen Lesen einer Liste verborgen bleiben.",
+        "Passe die Abstände an",
+        "Teste fünf neue Wörter morgen, nach drei Tagen und nach einer Woche. Diese Abstände sind ein Ausgangspunkt: Fehlerwörter wiederholst du früher. “Borrow” und “lend” beschreiben zum Beispiel zwei Seiten desselben Vorgangs: sich etwas leihen bzw. jemandem etwas leihen. Bilde bei Verwechslungen zwei gegensätzliche Sätze und teste dich am nächsten Tag erneut.",
+        "Setze borrow oder lend ein: “Can I ___ your pen?” und “Could you ___ me your pen?” Wiederhole die Aufgabe morgen ohne Lösung.",
+        "borrow; lend.",
+        "Lerne Wortverbindungen auf der Karte mit: “borrow a book from a friend” und “lend a book to a friend”. Besonders die Präpositionen from und to helfen dir, die Richtung der Leihgabe beim Sprechen richtig auszudrücken."
+      ],
+      [
+        "Englische Kreuzworträtsel lösen und dabei Wörter lernen",
+        "Hinweise, Kreuzungsbuchstaben und Kontext gemeinsam nutzen.",
+        "Mit sicheren Antworten beginnen",
+        "Beginne mit kurzen und vertrauten Hinweisen. Zähle die Kästchen und beachte die Richtung. Wenn dir ein Wort fehlt, nutze zunächst die Buchstaben der sich kreuzenden Lösungen, statt sofort nachzuschlagen. Passt ein Buchstabe nicht in beide Wörter, überprüfe zuerst die unsicherere Antwort.",
+        "Bedeutung im Zusammenhang prüfen",
+        "Ein englisches Wort kann mehrere Bedeutungen haben: “bank” bezeichnet eine Bank oder ein Flussufer. Achte darauf, welche Bedeutung der Hinweis meint. Wähle nach dem Rätsel drei schwierige Wörter und schreibe zu jedem einen neuen Satz. Damit übst du nicht nur das Erkennen, sondern auch den aktiven Gebrauch.",
+        "Vier Buchstaben: “the side of a river”. Der zweite Buchstabe ist A. Finde das Wort und schreibe anschließend einen Satz mit der anderen Bedeutung.",
+        "bank; Beispiel: I went to the bank to get cash.",
+        "Beachte die Wortart im Hinweis. “A person who teaches” verlangt ein Substantiv, während “to teach” auf ein Verb deutet. Kombiniere diese Information mit der Anzahl der Kästchen und den Kreuzungsbuchstaben."
+      ]
+    ]
+  },
+  "es": {
+    "name": "Español",
+    "hub": "Guías para aprender vocabulario en inglés",
+    "intro": "Aprende a recordar, escribir y utilizar palabras inglesas, no solo a reconocerlas. Elige un crucigrama de tu nivel y complementa la práctica con estos ejercicios breves.",
+    "play": "Resolver un crucigrama",
+    "guides": "Guías de aprendizaje",
+    "exercise": "Pruébalo",
+    "answer": "Comprueba la respuesta",
+    "levels": "Practicar por nivel",
+    "levelText": [
+      "Objetos conocidos y acciones cotidianas.",
+      "Compras, viajes y rutinas.",
+      "Experiencias y opiniones personales.",
+      "Razones, comparaciones y familias de palabras.",
+      "Expresiones académicas y profesionales.",
+      "Matices, modismos y elección precisa de palabras."
+    ],
+    "articles": [
+      [
+        "Rutina diaria de 15 minutos para aprender vocabulario inglés",
+        "Una práctica breve que combina recordar palabras, escribirlas y formar frases propias.",
+        "Los primeros cinco minutos",
+        "Elige cinco palabras de ayer. Escribe una pista en español para cada una y tapa las palabras en inglés. Di las respuestas en voz alta y escríbelas. Anota los errores junto a la corrección: mañana sabrás qué palabras necesitan más atención.",
+        "Los siguientes siete minutos",
+        "Abre un crucigrama de nivel A1 o A2. Antes de adivinar, lee la pista y cuenta las casillas. Si te atascas, pasa a otra palabra y vuelve cuando aparezcan letras cruzadas. Dedica los últimos tres minutos a dos palabras difíciles: escribe una frase sobre tu propia vida con cada una. Por ejemplo, “I take the bus to work.”",
+        "Completa “I ___ breakfast at seven.” y escribe otra frase sobre ti con el mismo verbo.",
+        "have; por ejemplo: I have lunch at noon.",
+        "Anota cuántas de tus cinco palabras recordaste sin pistas adicionales. Sustituye una o dos cuando las recuerdes con seguridad. Aprende expresiones completas: “have breakfast” suele significar desayunar; “make breakfast” significa preparar el desayuno."
+      ],
+      [
+        "Cómo recordar palabras en inglés con repasos espaciados",
+        "Un plan flexible de repaso al cabo de uno, tres y siete días.",
+        "Convierte la lista en una prueba",
+        "Escribe cada palabra inglesa en una cara de una tarjeta y su significado con un ejemplo breve en la otra. Al día siguiente, intenta recuperar la palabra a partir del significado antes de mirar la respuesta. El intento te permite detectar lagunas que quedan ocultas al releer la lista.",
+        "Adapta los intervalos",
+        "Prueba cinco palabras nuevas mañana, dentro de tres días y dentro de una semana. Son intervalos iniciales; repasa antes las palabras que no recuerdes. “Borrow” y “lend”, por ejemplo, se refieren a dos perspectivas del mismo intercambio: pedir algo prestado y prestar algo. Si las confundes, crea dos frases contrastadas y vuelve a intentarlo mañana.",
+        "Completa con borrow o lend: “Can I ___ your pen?” y “Could you ___ me your pen?” Oculta la solución y repite mañana.",
+        "borrow; lend.",
+        "Añade combinaciones a las tarjetas: “borrow a book from a friend” y “lend a book to a friend”. Las preposiciones from y to ayudan a distinguir quién recibe y quién entrega el objeto."
+      ],
+      [
+        "Cómo resolver crucigramas en inglés y ampliar vocabulario",
+        "Aprovecha las pistas, las letras cruzadas y el contexto.",
+        "Empieza por las respuestas seguras",
+        "Busca pistas breves y conocidas. Cuenta las casillas y comprueba la dirección antes de escribir. Si no conoces una palabra, aprovecha las letras de otras respuestas antes de recurrir al diccionario. Si una letra no encaja en ambas palabras, revisa primero la respuesta que menos seguridad te daba.",
+        "Comprueba el significado en contexto",
+        "Una palabra puede significar cosas distintas: “bank” es un banco o la orilla de un río. Identifica el significado que pide la pista. Al terminar, selecciona tres palabras difíciles y escribe una frase nueva con cada una. Reconocer una palabra en el crucigrama es útil, pero producirla en una frase requiere otra práctica.",
+        "Cuatro letras: “the side of a river”. La segunda letra es A. Encuentra la palabra y escribe luego una frase con su otro significado.",
+        "bank; por ejemplo: I went to the bank to get cash.",
+        "Fíjate en la categoría gramatical de la pista. “A person who teaches” pide un sustantivo, mientras que “to teach” sugiere un verbo. Combina esa información con la longitud de la respuesta y las letras cruzadas."
+      ]
+    ]
+  },
+  "fr": {
+    "name": "Français",
+    "hub": "Guides pour apprendre le vocabulaire anglais",
+    "intro": "Apprends à retrouver, écrire et employer les mots anglais, pas seulement à les reconnaître. Choisis une grille de mots croisés adaptée à ton niveau et entraîne-toi avec ces exercices.",
+    "play": "Jouer aux mots croisés",
+    "guides": "Guides d’apprentissage",
+    "exercise": "À toi de jouer",
+    "answer": "Vérifier la réponse",
+    "levels": "S’entraîner par niveau",
+    "levelText": [
+      "Objets familiers et actions quotidiennes.",
+      "Achats, voyages et habitudes.",
+      "Expériences et opinions personnelles.",
+      "Justifications, comparaisons et familles de mots.",
+      "Expressions universitaires et professionnelles.",
+      "Nuances, expressions idiomatiques et précision."
+    ],
+    "articles": [
+      [
+        "Une routine de 15 minutes par jour pour apprendre le vocabulaire anglais",
+        "Une pratique quotidienne courte : rappel actif, orthographe et phrases personnelles.",
+        "Les cinq premières minutes",
+        "Choisis cinq mots étudiés hier. Écris un indice en français pour chacun, puis cache les mots anglais. Prononce et écris les réponses de mémoire. Note les erreurs à côté des corrections pour savoir quels mots revoir en priorité demain.",
+        "Les sept minutes suivantes",
+        "Ouvre une grille de niveau A1 ou A2. Lis l’indice et compte les cases avant de proposer une réponse. Si tu bloques, passe à un autre mot et reviens quand des lettres croisées apparaissent. Pendant les trois dernières minutes, utilise deux mots difficiles dans des phrases sur ta propre vie. Exemple : “I take the bus to work.”",
+        "Complète “I ___ breakfast at seven.” puis écris une autre phrase sur toi avec le même verbe.",
+        "have ; par exemple : I have lunch at noon.",
+        "Note le nombre de mots retrouvés sans aide parmi les cinq. Remplace un ou deux mots quand tu les maîtrises. Apprends aussi des expressions : “have breakfast” signifie prendre le petit-déjeuner, tandis que “make breakfast” signifie le préparer."
+      ],
+      [
+        "Mémoriser les mots anglais grâce aux révisions espacées",
+        "Un planning souple avec un rappel à un, trois et sept jours.",
+        "Transforme la liste en test",
+        "Inscris le mot anglais au recto d’une carte et sa signification avec un exemple court au verso. Le lendemain, retrouve le mot à partir de sa signification avant de regarder la réponse. Cette tentative révèle les lacunes que la simple relecture peut masquer.",
+        "Adapte les intervalles",
+        "Teste cinq mots demain, trois jours après et une semaine après. Ces intervalles sont indicatifs ; revois plus tôt un mot oublié. Par exemple, “borrow” et “lend” décrivent deux côtés d’un même échange : emprunter et prêter. Si tu les confonds, invente deux phrases contrastées et teste-toi à nouveau le lendemain.",
+        "Complète avec borrow ou lend : “Can I ___ your pen?” et “Could you ___ me your pen?” Cache les réponses et recommence demain.",
+        "borrow ; lend.",
+        "Ajoute des associations utiles à tes cartes : “borrow a book from a friend” et “lend a book to a friend”. Les prépositions from et to te donnent des indices sur le sens de l’échange et sur la construction de la phrase."
+      ],
+      [
+        "Résoudre des mots croisés anglais pour enrichir son vocabulaire",
+        "Combine les indices, les lettres croisées et le contexte.",
+        "Commence par les réponses certaines",
+        "Repère les indices courts et familiers. Compte les cases et vérifie le sens d’écriture. Avant de consulter un dictionnaire, utilise les lettres fournies par les réponses croisées. Si une lettre ne convient pas aux deux mots, reviens d’abord sur la réponse dont tu étais le moins sûr.",
+        "Vérifie le sens en contexte",
+        "Un mot anglais peut avoir plusieurs sens : “bank” désigne une banque ou la rive d’un fleuve. Regarde quel sens est demandé par l’indice. Après la grille, sélectionne trois mots difficiles et écris une nouvelle phrase avec chacun. Reconnaître un mot et le produire dans une phrase sont deux compétences à entraîner.",
+        "Quatre lettres : “the side of a river”. La deuxième lettre est A. Trouve le mot, puis écris une phrase avec son autre sens.",
+        "bank ; par exemple : I went to the bank to get cash.",
+        "Repère la catégorie grammaticale de l’indice. “A person who teaches” appelle un nom, tandis que “to teach” suggère un verbe. Combine cette information avec la longueur du mot et les lettres croisées."
+      ]
+    ]
+  },
+  "it": {
+    "name": "Italiano",
+    "hub": "Guide per imparare il vocabolario inglese",
+    "intro": "Impara a ricordare, scrivere e usare le parole inglesi, non soltanto a riconoscerle. Scegli un cruciverba adatto al tuo livello e prova questi brevi esercizi.",
+    "play": "Risolvi un cruciverba",
+    "guides": "Guide di apprendimento",
+    "exercise": "Prova ora",
+    "answer": "Controlla la risposta",
+    "levels": "Esercitati per livello",
+    "levelText": [
+      "Oggetti comuni e azioni quotidiane.",
+      "Acquisti, viaggi e abitudini.",
+      "Esperienze e opinioni personali.",
+      "Motivazioni, confronti e famiglie di parole.",
+      "Espressioni accademiche e professionali.",
+      "Sfumature, modi di dire e scelta precisa delle parole."
+    ],
+    "articles": [
+      [
+        "Una routine di 15 minuti al giorno per imparare parole inglesi",
+        "Un esercizio quotidiano breve che unisce recupero dalla memoria, scrittura e frasi personali.",
+        "I primi cinque minuti",
+        "Scegli cinque parole studiate ieri. Scrivi un indizio in italiano per ciascuna e copri le parole inglesi. Pronuncia e scrivi le risposte a memoria. Annota gli errori accanto alla correzione: domani saprai quali parole meritano più attenzione.",
+        "I sette minuti successivi",
+        "Apri un cruciverba di livello A1 o A2. Leggi l'indizio e conta le caselle prima di indovinare. Se ti blocchi, passa a un'altra parola e torna quando trovi le lettere incrociate. Negli ultimi tre minuti usa due parole difficili in frasi sulla tua vita. Per esempio: “I take the bus to work.”",
+        "Completa “I ___ breakfast at seven.” e scrivi un'altra frase su di te con lo stesso verbo.",
+        "have; per esempio: I have lunch at noon.",
+        "Segna quante delle cinque parole hai ricordato senza aiuto. Sostituiscine una o due solo quando le ricordi con sicurezza. Impara anche espressioni intere: “have breakfast” significa fare colazione, mentre “make breakfast” significa prepararla."
+      ],
+      [
+        "Come ricordare le parole inglesi con il ripasso dilazionato",
+        "Un programma flessibile di ripasso dopo uno, tre e sette giorni.",
+        "Trasforma la lista in un test",
+        "Scrivi la parola inglese su un lato di una scheda e il significato con un breve esempio sull'altro. Il giorno dopo prova a recuperare la parola dal significato prima di guardare la soluzione. Il tentativo fa emergere le lacune che la semplice rilettura può nascondere.",
+        "Adatta gli intervalli",
+        "Ripassa cinque parole nuove domani, dopo tre giorni e dopo una settimana. Sono intervalli indicativi; ripeti prima quelle che non ricordi. “Borrow” e “lend”, ad esempio, indicano due prospettive dello stesso scambio: prendere in prestito e prestare. Se le confondi, scrivi due frasi contrapposte e riprova il giorno dopo.",
+        "Inserisci borrow o lend: “Can I ___ your pen?” e “Could you ___ me your pen?” Nascondi le soluzioni e riprova domani.",
+        "borrow; lend.",
+        "Aggiungi combinazioni alle schede: “borrow a book from a friend” e “lend a book to a friend”. Le preposizioni from e to ti ricordano la direzione dello scambio e la costruzione della frase."
+      ],
+      [
+        "Come risolvere cruciverba in inglese e ampliare il lessico",
+        "Usa insieme gli indizi, le lettere incrociate e il contesto.",
+        "Inizia dalle risposte sicure",
+        "Cerca gli indizi brevi e familiari. Conta le caselle e verifica la direzione prima di inserire la parola. Se non la conosci, usa le lettere delle risposte incrociate prima di consultare il dizionario. Se una lettera non coincide, ricontrolla la risposta di cui eri meno sicuro.",
+        "Controlla il significato nel contesto",
+        "La parola “bank” può significare banca oppure riva di un fiume. Individua il significato richiesto dall'indizio. Dopo il cruciverba scegli tre parole difficili e scrivi una nuova frase con ciascuna. Riconoscere una parola e usarla attivamente sono abilità da esercitare separatamente.",
+        "Quattro lettere: “the side of a river”. La seconda lettera è A. Trova la parola, poi scrivi una frase con l'altro significato.",
+        "bank; per esempio: I went to the bank to get cash.",
+        "Osserva la categoria grammaticale dell'indizio. “A person who teaches” richiede un sostantivo, mentre “to teach” suggerisce un verbo. Combina questa informazione con la lunghezza e le lettere incrociate."
+      ]
+    ]
+  },
+  "pt": {
+    "name": "Português",
+    "hub": "Guias para aprender vocabulário em inglês",
+    "intro": "Aprenda a recordar, escrever e usar palavras em inglês, em vez de apenas reconhecê-las. Escolha palavras cruzadas do seu nível e complemente a prática com exercícios curtos.",
+    "play": "Resolver palavras cruzadas",
+    "guides": "Guias de aprendizagem",
+    "exercise": "Experimente agora",
+    "answer": "Confira a resposta",
+    "levels": "Pratique por nível",
+    "levelText": [
+      "Objetos conhecidos e ações cotidianas.",
+      "Compras, viagens e rotinas.",
+      "Experiências e opiniões pessoais.",
+      "Justificativas, comparações e famílias de palavras.",
+      "Expressões acadêmicas e profissionais.",
+      "Nuances, expressões idiomáticas e precisão."
+    ],
+    "articles": [
+      [
+        "Uma rotina de 15 minutos por dia para aprender vocabulário em inglês",
+        "Uma prática diária curta com recuperação da memória, escrita e frases pessoais.",
+        "Os primeiros cinco minutos",
+        "Escolha cinco palavras estudadas ontem. Escreva uma pista em português para cada uma e cubra as palavras em inglês. Diga e escreva as respostas de memória. Anote os erros ao lado das correções para identificar o que precisa de mais atenção amanhã.",
+        "Os próximos sete minutos",
+        "Abra palavras cruzadas de nível A1 ou A2. Leia a pista e conte os quadrinhos antes de adivinhar. Se não souber a palavra, passe para outra e volte quando aparecerem letras cruzadas. Nos últimos três minutos, forme frases sobre a sua vida com duas palavras difíceis. Por exemplo: “I take the bus to work.”",
+        "Complete “I ___ breakfast at seven.” e escreva outra frase sobre você com o mesmo verbo.",
+        "have; por exemplo: I have lunch at noon.",
+        "Anote quantas das cinco palavras você conseguiu lembrar sem ajuda. Troque uma ou duas apenas quando as lembrar com segurança. Aprenda expressões completas: “have breakfast” significa tomar café da manhã; “make breakfast” significa prepará-lo."
+      ],
+      [
+        "Como memorizar palavras em inglês com revisão espaçada",
+        "Um plano flexível de revisão após um, três e sete dias.",
+        "Transforme a lista em um teste",
+        "Escreva a palavra inglesa de um lado de um cartão e o significado com um exemplo curto do outro. No dia seguinte, tente lembrar a palavra a partir do significado antes de olhar a solução. Essa tentativa revela dificuldades que a releitura costuma esconder.",
+        "Adapte os intervalos",
+        "Teste cinco palavras novas amanhã, depois de três dias e depois de uma semana. Esses intervalos são um ponto de partida; revise mais cedo as palavras que esquecer. “Borrow” e “lend”, por exemplo, descrevem lados opostos do mesmo empréstimo: pegar emprestado e emprestar. Se confundir os dois, escreva frases contrastantes e teste-se amanhã.",
+        "Complete com borrow ou lend: “Can I ___ your pen?” e “Could you ___ me your pen?” Cubra as respostas e repita amanhã.",
+        "borrow; lend.",
+        "Inclua combinações nos cartões: “borrow a book from a friend” e “lend a book to a friend”. As preposições from e to ajudam a lembrar a direção do empréstimo e a estrutura da frase."
+      ],
+      [
+        "Como resolver palavras cruzadas em inglês e ampliar o vocabulário",
+        "Combine pistas, letras cruzadas e contexto.",
+        "Comece pelas respostas que conhece",
+        "Procure pistas curtas e familiares. Conte os quadrinhos e confira a direção antes de escrever. Se não conhecer uma palavra, aproveite as letras de respostas cruzadas antes de consultar o dicionário. Quando uma letra não encaixar nas duas palavras, reveja primeiro a resposta de que tinha menos certeza.",
+        "Confira o significado no contexto",
+        "Uma palavra inglesa pode ter vários sentidos: “bank” significa banco ou margem de um rio. Observe o sentido indicado pela pista. Ao terminar, escolha três palavras difíceis e escreva uma nova frase com cada uma. Reconhecer uma palavra no jogo e usá-la ativamente são habilidades diferentes.",
+        "Quatro letras: “the side of a river”. A segunda letra é A. Descubra a palavra e escreva uma frase com o outro sentido.",
+        "bank; por exemplo: I went to the bank to get cash.",
+        "Observe a classe gramatical indicada pela pista. “A person who teaches” pede um substantivo, enquanto “to teach” sugere um verbo. Use essa informação junto com a quantidade de quadrinhos e as letras cruzadas."
+      ]
+    ]
+  },
+  "ru": {
+    "name": "Русский",
+    "hub": "Руководства по изучению английской лексики",
+    "intro": "Учитесь не только узнавать английские слова, но и вспоминать, писать и употреблять их. Выберите кроссворд своего уровня и дополните его короткими упражнениями.",
+    "play": "Решать кроссворд",
+    "guides": "Учебные материалы",
+    "exercise": "Попробуйте сами",
+    "answer": "Проверить ответ",
+    "levels": "Практика по уровням",
+    "levelText": [
+      "Знакомые предметы и повседневные действия.",
+      "Покупки, поездки и распорядок дня.",
+      "Описание опыта и выражение мнения.",
+      "Аргументы, сравнения и однокоренные слова.",
+      "Учебная и профессиональная лексика.",
+      "Оттенки значения, идиомы и точный выбор слов."
+    ],
+    "articles": [
+      [
+        "Как учить английские слова за 15 минут в день",
+        "Короткая ежедневная тренировка: вспоминание, правописание и собственные предложения.",
+        "Первые пять минут",
+        "Выберите пять вчерашних слов. Напишите русскую подсказку к каждому и закройте английские слова. Произнесите и запишите ответы по памяти. Отмечайте ошибки рядом с исправлениями, чтобы завтра уделить внимание именно трудным словам.",
+        "Следующие семь минут",
+        "Откройте кроссворд уровня A1 или A2. Прочтите подсказку и посчитайте клетки, прежде чем вводить ответ. Если не получается, перейдите к другому слову и вернитесь, когда появятся пересекающиеся буквы. В последние три минуты составьте предложения о своей жизни с двумя трудными словами. Например: “I take the bus to work.”",
+        "Дополните “I ___ breakfast at seven.” Затем составьте своё предложение с тем же глаголом.",
+        "have; например: I have lunch at noon.",
+        "Отмечайте, сколько из пяти слов вы вспомнили без помощи. Заменяйте одно или два слова новыми только после уверенного воспроизведения. Учите также сочетания: “have breakfast” — завтракать, а “make breakfast” — готовить завтрак."
+      ],
+      [
+        "Как запоминать английские слова с интервальным повторением",
+        "Гибкий план повторения через один, три и семь дней.",
+        "Превратите список в проверку",
+        "На одной стороне карточки напишите английское слово, на другой — значение и короткий пример. На следующий день попытайтесь вспомнить слово по значению, прежде чем смотреть ответ. Так выявляются пробелы, которые можно не заметить при простом перечитывании.",
+        "Подбирайте интервалы по результату",
+        "Проверьте пять новых слов завтра, через три дня и через неделю. Это начальные интервалы: забытые слова повторяйте раньше. Например, “borrow” и “lend” описывают разные стороны одного действия: брать и давать взаймы. Если вы перепутали их, напишите два контрастных предложения и проверьте себя на следующий день.",
+        "Вставьте borrow или lend: “Can I ___ your pen?” и “Could you ___ me your pen?” Спрячьте ответы и повторите завтра.",
+        "borrow; lend.",
+        "Добавляйте сочетания к карточкам: “borrow a book from a friend” и “lend a book to a friend”. Предлоги from и to помогают запомнить направление передачи предмета и построить правильную фразу."
+      ],
+      [
+        "Как решать английские кроссворды и расширять словарный запас",
+        "Используйте подсказки, пересекающиеся буквы и контекст вместе.",
+        "Начните с уверенных ответов",
+        "Найдите короткие знакомые подсказки. Посчитайте клетки и проверьте направление. Если слово неизвестно, воспользуйтесь буквами из пересекающихся ответов, прежде чем открывать словарь. Если буква не подходит обоим словам, сначала проверьте менее уверенный ответ.",
+        "Уточните значение по контексту",
+        "Слово “bank” может означать банк или берег реки. Определите, какое значение требуется в подсказке. После решения выберите три трудных слова и составьте с каждым новое предложение. Узнавание слова в кроссворде и его активное употребление — разные навыки.",
+        "Четыре буквы: “the side of a river”. Вторая буква A. Найдите слово и напишите предложение с другим его значением.",
+        "bank; например: I went to the bank to get cash.",
+        "Обращайте внимание на часть речи. “A person who teaches” требует существительного, а “to teach” указывает на глагол. Сочетайте эту информацию с длиной слова и пересекающимися буквами."
+      ]
+    ]
+  },
+  "ar": {
+    "name": "العربية",
+    "hub": "أدلة تعلّم مفردات اللغة الإنجليزية",
+    "intro": "تدرّب على استرجاع الكلمات الإنجليزية وكتابتها واستخدامها، بدل الاكتفاء بالتعرّف عليها. اختر لغز كلمات متقاطعة يناسب مستواك واستعن بالتمارين القصيرة التالية.",
+    "play": "حلّ لغز الكلمات المتقاطعة",
+    "guides": "أدلة التعلّم",
+    "exercise": "جرّب الآن",
+    "answer": "تحقّق من الإجابة",
+    "levels": "تدرّب حسب المستوى",
+    "levelText": [
+      "الأشياء المألوفة والأفعال اليومية.",
+      "التسوّق والسفر والعادات اليومية.",
+      "وصف التجارب والتعبير عن الرأي.",
+      "التعليل والمقارنة وعائلات الكلمات.",
+      "التعبيرات الأكاديمية والمهنية.",
+      "فروق المعنى والتعابير الاصطلاحية والدقة."
+    ],
+    "articles": [
+      [
+        "روتين يومي من 15 دقيقة لتعلّم مفردات الإنجليزية",
+        "تدريب يومي قصير يجمع استرجاع الكلمات وتهجئتها واستخدامها في جمل شخصية.",
+        "الدقائق الخمس الأولى",
+        "اختر خمس كلمات درستها بالأمس. اكتب تلميحاً بالعربية لكل كلمة وأخفِ الكلمات الإنجليزية. انطق الإجابات واكتبها من الذاكرة. سجّل الخطأ إلى جانب التصحيح كي تعرف ما يحتاج إلى مراجعة إضافية غداً.",
+        "الدقائق السبع التالية",
+        "افتح لغزاً من المستوى A1 أو A2. اقرأ التلميح وعدّ الخانات قبل تخمين الإجابة. إذا تعذّرت عليك كلمة فاتركها مؤقتاً وعد إليها بعد ظهور الحروف المتقاطعة. خصّص الدقائق الثلاث الأخيرة لكلمتين صعبتين واستخدم كل واحدة في جملة عن حياتك. مثال: “I take the bus to work.”",
+        "أكمل الجملة “I ___ breakfast at seven.” ثم اكتب جملة أخرى عن نفسك بالفعل نفسه.",
+        "have؛ مثال: I have lunch at noon.",
+        "سجّل عدد الكلمات التي تذكّرتها من الخمس دون مساعدة. استبدل كلمة أو كلمتين عندما تتمكّن من استرجاعها بثقة. تعلّم العبارات كاملة أيضاً: “have breakfast” تعني تناول الفطور، أما “make breakfast” فتعني إعداده."
+      ],
+      [
+        "كيف تتذكّر الكلمات الإنجليزية بالمراجعة المتباعدة",
+        "خطة مراجعة مرنة بعد يوم وثلاثة أيام وأسبوع.",
+        "حوّل القائمة إلى اختبار",
+        "اكتب الكلمة الإنجليزية على وجه بطاقة، ومعناها ومثالاً قصيراً على الوجه الآخر. في اليوم التالي حاول استرجاع الكلمة من معناها قبل النظر إلى الجواب. تكشف هذه المحاولة نقاط الضعف التي قد تخفيها إعادة القراءة.",
+        "عدّل الفواصل حسب النتيجة",
+        "اختبر خمس كلمات جديدة غداً، ثم بعد ثلاثة أيام وبعد أسبوع. هذه فواصل مقترحة وليست قاعدة ثابتة؛ راجع الكلمة المنسية في وقت أقرب. مثلاً، تصف كلمتا “borrow” و“lend” طرفين من عملية واحدة: الاستعارة والإعارة. إذا خلطت بينهما فاكتب جملتين متقابلتين وأعد الاختبار في اليوم التالي.",
+        "أكمل باستخدام borrow أو lend: “Can I ___ your pen?” و“Could you ___ me your pen?” أخفِ الإجابات وأعد المحاولة غداً.",
+        "borrow؛ lend.",
+        "أضف تراكيب مفيدة إلى البطاقات: “borrow a book from a friend” و“lend a book to a friend”. يساعد حرفا الجر from وto في تذكّر اتجاه الإعارة وتركيب الجملة."
+      ],
+      [
+        "كيف تحل الكلمات المتقاطعة الإنجليزية وتوسّع مفرداتك",
+        "اجمع بين التلميحات والحروف المتقاطعة والسياق.",
+        "ابدأ بالإجابات التي تعرفها",
+        "ابحث عن تلميحات قصيرة ومألوفة. عدّ الخانات وتحقّق من اتجاه الإجابة. إذا لم تعرف كلمة فاستفد من حروف الكلمات المتقاطعة قبل الرجوع إلى القاموس. إذا لم يلائم حرفٌ الكلمتين فراجع أولاً الإجابة التي لم تكن متأكداً منها.",
+        "تحقّق من المعنى في السياق",
+        "قد تكون للكلمة الإنجليزية معانٍ متعددة: فكلمة “bank” تعني مصرفاً أو ضفة نهر. حدّد المعنى المراد في التلميح. بعد إنهاء اللغز اختر ثلاث كلمات صعبة واكتب جملة جديدة بكل واحدة. فالتعرّف على الكلمة في اللغز واستعمالها في جملة مهارتان مختلفتان.",
+        "أربعة حروف: “the side of a river”. الحرف الثاني A. اعثر على الكلمة ثم اكتب جملة بمعناها الآخر.",
+        "bank؛ مثال: I went to the bank to get cash.",
+        "انتبه إلى نوع الكلمة المطلوب. فالتلميح “A person who teaches” يتطلّب اسماً، بينما “to teach” يشير إلى فعل. اجمع هذه المعلومة مع عدد الخانات والحروف المتقاطعة."
+      ]
+    ]
+  },
+  "ja": {
+    "name": "日本語",
+    "hub": "英語の語彙を増やす学習ガイド",
+    "intro": "英単語を見て意味が分かるだけでなく、思い出す・書く・使う練習をしましょう。自分のレベルに合ったクロスワードを選び、短い練習問題を活用してください。",
+    "play": "クロスワードに挑戦",
+    "guides": "学習ガイド",
+    "exercise": "練習問題",
+    "answer": "答えを確認",
+    "levels": "レベル別の練習",
+    "levelText": [
+      "身近な物や日常の動作。",
+      "買い物、旅行、日々の習慣。",
+      "経験を説明したり意見を述べたりする表現。",
+      "理由、比較、語族。",
+      "学術・仕事で使う表現。",
+      "意味の微妙な違い、慣用表現、正確な語の選択。"
+    ],
+    "articles": [
+      [
+        "毎日15分で取り組む英単語学習の習慣",
+        "思い出す、つづりを書く、自分の文で使うという三つの練習を組み合わせます。",
+        "最初の5分",
+        "昨日覚えた単語を五つ選びます。それぞれの日本語のヒントを書き、英単語を隠して声に出し、つづりを書いてみましょう。間違いは消さず、正しい形を横に書きます。次の日に何を重点的に練習するかが分かります。",
+        "次の7分",
+        "A1 または A2 のクロスワードを開きます。答えを考える前にヒントを読み、マスの数を確かめましょう。分からない単語は後回しにして、交差する文字が入ってから戻ります。最後の3分では難しかった二語を選び、自分の生活について例文を作ります。例： “I take the bus to work.”",
+        "“I ___ breakfast at seven.” の空欄を埋め、同じ動詞を使って自分のことを表す別の文を書きましょう。",
+        "have。例： I have lunch at noon.",
+        "五語のうち、追加のヒントなしで思い出せた数を記録します。確実に覚えたら一、二語を新しい語に入れ替えましょう。単語の組み合わせも覚えます。“have breakfast” は朝食を取ること、“make breakfast” は朝食を作ることです。"
+      ],
+      [
+        "間隔を空けた復習で英単語を覚える方法",
+        "翌日、3日後、1週間後を目安にした柔軟な復習計画です。",
+        "単語リストを小テストに変える",
+        "カードの片面に英単語、反対側に意味と短い例文を書きます。翌日は答えを見る前に、意味から単語を思い出してみましょう。ただ一覧を読み返すと見落としがちな苦手な部分が見えてきます。",
+        "結果に合わせて間隔を調整する",
+        "新しい五語を翌日、3日後、1週間後に確認してみましょう。これは目安です。思い出せなかった語はもっと早く復習します。例えば “borrow” は借りる、 “lend” は貸すというように、同じやり取りを反対側から表します。混同したら対照的な二つの例文を作り、翌日もう一度試します。",
+        "borrow または lend を入れてください。“Can I ___ your pen?” と “Could you ___ me your pen?” 答えを隠し、明日も解きましょう。",
+        "borrow、lend。",
+        "カードには語の組み合わせも加えましょう。“borrow a book from a friend” と “lend a book to a friend” のように前置詞 from と to も一緒に覚えると、物の移動の向きと文の形を思い出しやすくなります。"
+      ],
+      [
+        "英語クロスワードの解き方と語彙の増やし方",
+        "ヒント、交差する文字、文脈を組み合わせて学びます。",
+        "確実な答えから始める",
+        "短くてよく知っているヒントを探します。単語を入力する前にマスの数と方向を確かめましょう。分からない語があってもすぐに辞書を引かず、ほかの答えから得られる文字を使います。交差部分の文字が合わないときは、自信のなかった答えから見直しましょう。",
+        "文脈で意味を確認する",
+        "英単語には複数の意味があります。例えば “bank” は銀行という意味も川岸という意味もあります。ヒントがどちらを指しているかを考えます。解き終わったら難しかった三語を選んで新しい例文を作りましょう。見て分かることと、自分から使えることは別の練習が必要です。",
+        "4文字：“the side of a river”。2文字目は A です。単語を見つけ、別の意味で使った英文を書きましょう。",
+        "bank。例： I went to the bank to get cash.",
+        "ヒントが求める品詞にも注意してください。“A person who teaches” は名詞を求め、“to teach” は動詞を示唆します。マスの数や交差する文字と合わせて考えましょう。"
+      ]
+    ]
+  }
+}
