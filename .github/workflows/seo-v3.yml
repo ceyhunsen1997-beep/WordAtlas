@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - name: Check all generated pages and links
@@ -22,7 +22,7 @@ jobs:
         run: node --check app.js
       - name: Browser smoke tests
         run: |
-          python3 -m pip install playwright==1.58.2
+          python3 -m pip install playwright==1.66.1
           python3 -m playwright install --with-deps chromium
           mkdir -p /tmp/wa-preview
           ln -s "$GITHUB_WORKSPACE" /tmp/wa-preview/WordAtlas
